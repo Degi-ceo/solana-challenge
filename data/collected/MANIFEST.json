@@ -1,0 +1,14 @@
+{
+  "written_utc": "2026-12-05 17:27:51",
+  "rows": {
+    "launches": 93811,
+    "snaps": 513604,
+    "probes": 64278,
+    "safety": 52486,
+    "meta": 17
+  },
+  "first_detected_utc": "2026-11-18 23:14:51",
+  "last_detected_utc": "2026-12-05 17:26:51",
+  "bytes_gz": 83050589,
+  "sha256_gz": "1004806b835458a56cb29833e9584fb42161633fddfabde08816f86351879aef"
+}
